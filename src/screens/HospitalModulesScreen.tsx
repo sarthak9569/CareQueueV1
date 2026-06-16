@@ -41,11 +41,11 @@ export const HospitalModulesScreen: React.FC = () => {
           <View style={styles.trafficGrid}>
             <View style={styles.trafficItem}>
               <Typography variant="h2" color={colors.surface}>24</Typography>
-              <Typography variant="caption" color={colors.surface} opacity={0.8}>ACTIVE DEPTS</Typography>
+              <Typography variant="caption" color={colors.surface} style={{ opacity: 0.8 }}>ACTIVE DEPTS</Typography>
             </View>
             <View style={styles.trafficItem}>
               <Typography variant="h2" color={colors.surface}>High</Typography>
-              <Typography variant="caption" color={colors.surface} opacity={0.8}>TRAFFIC LEVEL</Typography>
+              <Typography variant="caption" color={colors.surface} style={{ opacity: 0.8 }}>TRAFFIC LEVEL</Typography>
             </View>
           </View>
         </View>
@@ -56,11 +56,11 @@ export const HospitalModulesScreen: React.FC = () => {
           <Typography variant="caption" weight="800" color={colors.primary}>RECENTLY SYNCHRONIZED DEPTS</Typography>
           <View style={styles.ticker}>
             <View style={styles.tickerItem}>
-              <Badge label="NEW" variant="success" size="small" />
+              <Badge label="NEW" variant="success" />
               <Typography variant="caption" weight="600" style={{ marginLeft: 8 }}>Pediatrics - Dr. Usha</Typography>
             </View>
             <View style={styles.tickerItem}>
-              <Badge label="NEW" variant="success" size="small" />
+              <Badge label="NEW" variant="success" />
               <Typography variant="caption" weight="600" style={{ marginLeft: 8 }}>Gynocology - Unit 1</Typography>
             </View>
           </View>
